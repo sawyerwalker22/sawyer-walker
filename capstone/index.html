@@ -155,6 +155,14 @@
     .topbar .links a:not(:first-child) { display: none; }
     h2 { font-size: 23px; }
   }
+  .map-tabs { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; margin:4px 0 14px; }
+  .map-tabs button { font: inherit; font-size:14px; padding:8px 16px; border:0; background:var(--card); color:var(--ink-2); cursor:pointer; }
+  .map-tabs button[aria-selected="true"] { background:var(--navy); color:#fff; box-shadow: inset 0 -3px 0 var(--red); }
+  .map-tabs button:focus-visible { outline:2px solid var(--navy-mark); outline-offset:-2px; }
+  .map-panels { position:relative; }
+  .map-panel { visibility:hidden; position:absolute; top:0; left:0; width:100%; }
+  .map-panel.active { visibility:visible; position:relative; }
+  .map-name { font-weight:bold; color:var(--navy); margin:0 0 2px; font-size:15px; }
 </style>
 </head>
 <body>
@@ -257,6 +265,25 @@
     <div class="area-head"><div><h2>2. Affected Demographics: Who Bears the Costs of AI in the Economy</h2></div></div>
     <p class="sub">AI's effects do not fall evenly. Gender and race shape who is exposed to automation and who holds the jobs AI is creating.</p>
     <div class="card chart"><p class="chart-title">Women&rsquo;s share of workers</p><p class="chart-sub">Total workforce vs. AI-vulnerable jobs</p><div class="keys"><span><i style="background:var(--navy-mark)"></i>Overall workforce (comparison)</span><span><i style="background:var(--red-mark)"></i>AI-vulnerable jobs</span></div><div id="c-women"></div><p class="explain"><b>What you're looking at:</b> Women hold just under half of all U.S. jobs but more than 4 in 5 of the jobs most vulnerable to AI, such as administrative and clerical work. Women of color alone hold more than 30% of the 15 most vulnerable jobs.</p><p class="src">Source: National Partnership for Women &amp; Families (2026).</p></div>
+    <div class="card chart map-toggle" style="margin-top:16px">
+      <p class="chart-title">National maps: AI job risk and unemployment by state</p>
+      <div class="map-tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-panel="mp-risk">AI job risk</button>
+        <button role="tab" aria-selected="false" data-panel="mp-unemp">Unemployment rate</button>
+      </div>
+      <div class="map-panels">
+        <div class="map-panel active" id="mp-risk"><p class="map-name">Where AI job risk is concentrated, by state</p><p class="chart-sub">Estimated share of jobs at risk of AI displacement, median adoption scenario. Hover over a state for details.</p>
+      <p style="margin:0 0 6px;font-size:13px;color:var(--ink-2)"><b>Legend: share of a state's jobs at risk of AI displacement</b> (U.S. average: 6.2%)</p><div class="keys"><span><i style="background:#e3ebf5"></i>Under 5.0%</span><span><i style="background:#bfd0e7"></i>5.0–5.4%</span><span><i style="background:#8eabd3"></i>5.5–5.9%</span><span><i style="background:#5a82bb"></i>6.0–6.4%</span><span><i style="background:#2b5c9e"></i>6.5–6.9%</span><span><i style="background:#14284b"></i>7.0% or more</span></div>
+      <iframe src="ai_jobs_map.html" title="Map of the estimated share of jobs at risk of AI displacement by U.S. state" style="width:100%;height:520px;border:0;border-radius:6px;display:block"></iframe>
+      <p class="explain"><b>What you're looking at:</b> Each shade of blue is a range of the share of a state's jobs at risk of AI displacement, from under 5% (lightest) to 7% or more (darkest); the U.S. average is about 6.2%. Risk is highest where office, tech and government work is concentrated, such as Massachusetts, Virginia, Maryland and Washington (about 7%), and in Washington, D.C. (11.3%), and lowest in states like Mississippi and Wyoming (about 4.5%). This map is not broken down by gender or race because no state-level AI risk data by demographic group is published; nationally, women hold most of these AI-vulnerable jobs (83%). The Unemployment rate map is broken down by group.</p>
+      <p class="src">Source: Tufts University Digital Planet, American AI Jobs Risk Index (March 2026); National Partnership for Women &amp; Families (2026).</p></div>
+        <div class="map-panel" id="mp-unemp"><p class="map-name">Unemployment rate by state, by gender and race/ethnicity</p><p class="chart-sub">2025 annual averages. Use the box in the map's top-right corner to switch between all workers, women, men, Black, Hispanic, White, and Asian American &amp; Pacific Islander workers. Hover over a state for details.</p>
+      <p style="margin:0 0 6px;font-size:13px;color:var(--ink-2)"><b>Legend: unemployment rate for the selected group</b> (same scale for every group; recent college graduates nationally: 5.6%)</p><div class="keys"><span><i style="background:#f6e6e8"></i>Under 3.0%</span><span><i style="background:#e3b3bb"></i>3.0–3.9%</span><span><i style="background:#c97685"></i>4.0–4.9%</span><span><i style="background:#a8293d"></i>5.0–5.9%</span><span><i style="background:#8a2234"></i>6.0–7.9%</span><span><i style="background:#5e1220"></i>8.0% or more</span></div>
+      <iframe src="unemployment_map.html" title="Map of 2025 unemployment rates by U.S. state, by gender and race/ethnicity" style="width:100%;height:560px;border:0;border-radius:6px;display:block"></iframe>
+      <p class="explain"><b>What you're looking at:</b> Every group uses the same color scale, so switching groups shows real differences. Rates for women and men are close in most states. The racial gaps are much larger: nationally, Black workers' unemployment (6.8%) is double White workers' (3.4%), and it is above the 5.6% rate for recent college graduates in 35 states and D.C., reaching 10.7% in Michigan and 10.4% in Nevada. Hispanic unemployment is above 5.6% in 13 states and D.C. Rates marked "estimate, small sample" in the hover text rely more on national data and should be read with caution.</p>
+      <p class="src">Source: Economic Policy Institute analysis of BLS LAUS and CPS data, State Unemployment by Race and Ethnicity (2025); U.S. Bureau of Labor Statistics, Geographic Profile of Employment and Unemployment, preliminary 2025 averages (women and men); Federal Reserve Bank of New York (2026).</p></div>
+      </div>
+    </div>
     <p class="verdict"><b>Key takeaway:</b> The costs of AI in the economy fall unevenly. Women, and especially women of color, hold most of the jobs AI is most likely to change, so access to training and fair hiring will shape who benefits from AI and who falls behind.</p>
   </section>
 
@@ -298,7 +325,7 @@
     <h2>Sources</h2>
     <div class="rule"></div>
     <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
-      <p style="margin:0;color:var(--ink-2)">All 29 government, academic and industry sources behind this dashboard are on one page.</p>
+      <p style="margin:0;color:var(--ink-2)">All 33 government, academic and industry sources behind this dashboard are on one page.</p>
       <a class="src-btn" href="sources.html">View all sources &rarr;</a>
     </div>
   </section>
@@ -440,6 +467,16 @@
 
 
 })();
+</script>
+<script>
+document.querySelectorAll('.map-toggle').forEach(function(card){
+  card.querySelectorAll('.map-tabs button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      card.querySelectorAll('.map-tabs button').forEach(function(b){b.setAttribute('aria-selected', b===btn ? 'true':'false');});
+      card.querySelectorAll('.map-panel').forEach(function(pn){pn.classList.toggle('active', pn.id===btn.dataset.panel);});
+    });
+  });
+});
 </script>
 </body>
 </html>

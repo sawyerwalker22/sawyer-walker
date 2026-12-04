@@ -3,7 +3,8 @@
 Welcome to my portfolio. I am an applied data science graduate student at Howard University with a particular interest in business analytics and data-driven consulting. I combine a sociologist's curiosity with data science skills to turn complex research into meaningful, evidence-based solutions.
 
 🔗 **Live site:** https://sawyerwalker22.github.io/sawyer-walker/<br>
-📄 **Resume page:** https://sawyerwalker22.github.io/sawyer-walker/resume/
+📄 **Resume page:** https://sawyerwalker22.github.io/sawyer-walker/resume/<br>
+📊 **Data Story page:** https://sawyerwalker22.github.io/sawyer-walker/story/ ([`story.md`](story.md))
 
 ---
 
@@ -34,6 +35,12 @@ I'm completing my M.S. in Applied Data Science & Analytics at Howard University 
 - Skills and tools
 - Contact section
 
+**Data Story page** (`story.md`)
+- Headline, executive summary and instructions for interacting with the visuals
+- Embedded interactive Flourish data story (seven frames)
+- Interactive state maps built with Python (Folium): AI job risk, and unemployment by gender and race
+- Link to the full capstone dashboard
+
 **Resume page** (`resume.html`)
 - Contact information
 - Summary
@@ -51,6 +58,9 @@ I'm completing my M.S. in Applied Data Science & Analytics at Howard University 
 sawyer-walker/
 ├── index.html                       # Landing page
 ├── resume.html                      # Web resume (served at /resume/)
+├── story.md                         # Data Story page (served at /story/)
+├── capstone/                        # Capstone dashboard, sources page and Folium maps
+├── maps/                            # Compact copies of the Folium maps for the Data Story page
 ├── Sawyer_Walker_Resume.pdf (2).pdf # Downloadable PDF resume
 ├── _config.yml                      # GitHub Pages / Jekyll settings
 └── README.md                        # This file

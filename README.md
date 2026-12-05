@@ -1,6 +1,6 @@
 # Sawyer Walker | Data Science E-Portfolio
 
-Welcome to my portfolio. I am an applied data science graduate student at Howard University with a particular interest in business analytics and data-driven consulting. I combine a sociologist's curiosity with data science skills to turn complex research into meaningful, evidence-based solutions.
+Welcome to my portfolio. I am an applied data science graduate student at Howard University with a particular interest in business analytics and general data analytics. I combine a sociologist's curiosity with data science skills to turn complex research into meaningful, evidence-based solutions.
 
 🔗 **Live site:** https://sawyerwalker22.github.io/sawyer-walker/<br>
 📄 **Resume page:** https://sawyerwalker22.github.io/sawyer-walker/resume/<br>

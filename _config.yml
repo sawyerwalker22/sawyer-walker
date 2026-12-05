@@ -6,6 +6,7 @@ description: "Data Science Student | Business Analytics & Consulting"
 theme: minima
 header_pages:
   - capstone/story.md
+  - capstone/social_justice.md
   - resume.html
 
 # Theme option 2: Cayman (swap with the lines above if you prefer it; uses the .btn button style)

@@ -41,7 +41,7 @@ permalink: /
   }
   nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
   nav .brand { font-weight: bold; letter-spacing: 0.5px; color: #fff; text-decoration: none; }
-  nav .links a { color: #efe6dc; text-decoration: none; margin-left: 22px; font-size: 15px; }
+  nav .links a { color: #efe6dc; text-decoration: none; margin-left: 18px; font-size: 15px; }
   nav .links a:hover { color: #e3cdb6; }
   nav .links a.resume-link { color: #e3cdb6; font-weight: bold; }
 
@@ -90,6 +90,11 @@ permalink: /
   .card .icon { font-size: 28px; }
   .card h3 { margin: 8px 0 6px; font-size: 19px; color: var(--navy); }
   .card p { margin: 0; font-size: 16px; color: #4e3f35; }
+  .pillar-box { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--gold); border-radius: 10px; padding: 18px 28px 18px 24px; }
+  .pillar-box ol { margin: 0; padding-left: 22px; }
+  .pillar-box li { margin: 8px 0; font-size: 17px; color: var(--navy); }
+  .pillar-box li a { font-weight: bold; }
+  .pillar-box li span { color: #4e3f35; font-size: 16px; }
 
   .project { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--gold); border-radius: 10px; padding: 26px 28px; }
   .project .tag { display: inline-block; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 4px; }
@@ -151,6 +156,9 @@ permalink: /
       <a href="#work">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
+      <a href="https://github.com/sawyerwalker22/sawyer-walker/blob/main/capstone/statistical_analysis.ipynb">Statistics</a>
+      <a href="https://github.com/sawyerwalker22/sawyer-walker/blob/main/capstone/machine_learning.ipynb">Machine Learning</a>
+      <a href="social-justice/">Social Justice</a>
       <a href="story/">Data Story</a>
       <a class="resume-link" href="resume/">Resume</a>
     </div>
@@ -243,6 +251,18 @@ permalink: /
         <li>Data literacy</li>
       </ul>
       <p style="margin:18px 0 0"><a class="btn btn-primary" href="capstone/">View the Dashboard &rarr;</a> <a class="btn btn-ghost" href="story/">Read the Data Story &rarr;</a></p>
+    </div>
+
+    <h2 id="capstone-portfolio" style="margin-top:56px">Capstone Portfolio</h2>
+    <div class="rule"></div>
+    <div class="pillar-box">
+      <ol>
+        <li><a href="https://github.com/sawyerwalker22/sawyer-walker/blob/main/capstone/statistical_analysis.ipynb">Statistical Analysis</a> <span>(The Retrospective): EDA, hypothesis testing and data preparation in Python</span></li>
+        <li><a href="https://github.com/sawyerwalker22/sawyer-walker/blob/main/capstone/machine_learning.ipynb">Machine Learning</a> <span>(The Prediction): feature engineering, model training and evaluation in Python</span></li>
+        <li><a href="social-justice/">Computational Social Justice</a> <span>(The Impact): one-page narrative on AI hiring bias and who bears the cost</span></li>
+        <li><a href="story/">Data Storytelling</a> <span>(The Visual): the final storyboard with the interactive Flourish dashboard embedded</span></li>
+      </ol>
+    </div>
     </div>
   </div>
 </section>

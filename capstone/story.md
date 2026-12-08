@@ -24,6 +24,12 @@ permalink: /story/
   .page-content hr { border: 0; border-top: 1px solid #e3dfd6; }
   .site-footer { background: #14284b; color: #e8ecf3; border-top: 5px solid #7d1d2c; }
   .site-footer a, .site-footer .footer-heading, .site-footer .contact-list, .site-footer p { color: #e8ecf3; }
+  .story-card.conclusion { border-top-color: #14284b; }
+  .story-card .answer { font-size: 18px !important; color: #14284b; line-height: 1.55; }
+  details.text-version { background: #fdfcfa; border: 1px solid #e3dfd6; border-radius: 8px; padding: 12px 18px; margin: 14px 0 6px; }
+  details.text-version summary { cursor: pointer; color: #14284b; font-weight: bold; }
+  details.text-version summary:focus-visible, .page-content a:focus-visible { outline: 3px solid #2b5c9e; outline-offset: 2px; }
+  details.text-version ol { margin-top: 10px; }
 </style>
 
 
@@ -51,6 +57,19 @@ As organizations lean on artificial intelligence to guide hiring, investment and
 
 <div class="flourish-embed" data-src="story/3866500"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3866500/thumbnail" width="100%" alt="Flourish data story: AI dependence and the trajectory of data-driven business decisions"></noscript></div>
 
+<details class="text-version">
+<summary>Read a text version of the seven frames</summary>
+<ol>
+<li>The job market: job cuts that companies blamed on AI rose from about 7,600 in January 2026 to about 38,600 in May, roughly 40% of all announced cuts.</li>
+<li>Resume screening: when researchers changed only the names on identical resumes, AI models favored Eurocentric names 85% of the time and female names only 11% of the time.</li>
+<li>Hiring rates: recent college graduates have 5.6% unemployment, compared with 4.2% for all workers and 3.1% for all college graduates.</li>
+<li>The economy: AI spending drives a large share of U.S. growth (about half of 2026 growth by one estimate), while workers who use generative AI save about 5.4% of their work hours.</li>
+<li>Social justice: women are 47% of the workforce but 83% of workers in AI-vulnerable jobs, and women of color hold 31% of the most vulnerable roles.</li>
+<li>Business adoption: about 20% of all U.S. firms use AI, rising to 37% among firms with 250 or more employees.</li>
+<li>Financial outcomes: 88% of organizations use AI and 80% report productivity gains, but only 37% see any profit impact and 6% earn 5% or more of their profit from it.</li>
+</ol>
+</details>
+
 ## Where AI Job Risk Is Concentrated
 
 Each shade of blue is a range of the share of a state's jobs at risk of AI displacement, from under 5% (lightest) to 7% or more (darkest). The U.S. average is about 6.2%.
@@ -66,6 +85,24 @@ Each shade of red is a range of the unemployment rate for the group you select, 
 <iframe src="{{ '/maps/unemployment_map.html' | relative_url }}" title="Interactive map of 2025 unemployment rates by U.S. state, by gender and race/ethnicity" style="width:100%; height:560px; border:0;" loading="lazy"></iframe>
 
 *Source: Economic Policy Institute analysis of BLS data (2025); U.S. Bureau of Labor Statistics, preliminary 2025 state data; Federal Reserve Bank of New York (2026).*
+
+## Conclusion: Answering the Research Question
+
+<div class="story-card conclusion" markdown="1">
+
+*How has the dependency on AI changed the trajectory for data-driven business decisions, and what role does it play in shaping how organizations rely on it?*
+
+<p class="answer">AI has shifted data-driven decisions from human-led to AI-assisted faster than organizations have built the returns, the skills, or the fairness safeguards to support that shift. AI now acts as a default input to decisions, but reliance is running ahead of results and judgment, and its costs fall on the workers least able to absorb them.</p>
+
+Three findings lead to this answer:
+
+1. Reliance is outpacing results. 88% of organizations use AI and 80% report productivity gains, yet only 37% see any profit impact.
+2. Reliance is outpacing judgment. 89% of employees use AI, but only 33% were trained by their employer, and more trust in AI is linked to less critical thinking.
+3. The costs fall unevenly. AI was cited in about 40% of announced job cuts in May 2026, women hold 83% of AI-vulnerable jobs, AI resume screeners favored Eurocentric names 85% of the time, and Black unemployment is double White unemployment. My machine learning model adds that office and knowledge work, the work that produces data-driven decisions, is the most exposed: 56% of those occupations are high risk.
+
+The trajectory is not fixed. Organizations that pair AI with employee training, regular bias audits, and measured pilots can capture its gains without passing the costs to the workers who bear them today.
+
+</div>
 
 ---
 
